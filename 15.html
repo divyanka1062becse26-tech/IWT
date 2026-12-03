@@ -1,0 +1,312 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Daily News Portal</title>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #F3E9D2;
+            color: #39342D;
+        }
+
+        header {
+            background-color: #292725;
+            color: white;
+            text-align: center;
+            padding: 2rem;
+            min-height: 25vh;
+        }
+
+        header h1 {
+            font-family: Georgia;
+            font-size: 3vw;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            color: #D69E36;
+            font-size: 1.2rem;
+        }
+
+        nav {
+            background-color: #665B49;
+            padding: 1rem;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 2rem;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-size: 1rem;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #F3C66A;
+        }
+
+        .breaking {
+            background-color: #D69E36;
+            color: #292725;
+            padding: 1rem;
+            font-weight: bold;
+            text-align: center;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 2rem auto;
+        }
+
+        .container h2 {
+            color: #292725;
+            font-family: Georgia;
+            font-size: 2rem;
+        }
+
+        .news-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 1.5rem;
+        }
+
+        .news-card {
+            background-color: #FFFDF7;
+            width: 30%;
+            min-width: 250px;
+            padding: 1.5rem;
+            border: 2px solid #D8C9A8;
+            border-radius: 10px;
+            flex-grow: 1;
+        }
+
+        .news-card h3 {
+            color: #665B49;
+            font-size: 1.3rem;
+        }
+
+        .news-card p {
+            font-size: 1rem;
+            line-height: 1.6;
+        }
+
+        .category {
+            color: #B17C19;
+            font-weight: bold;
+            font-size: 0.9rem;
+        }
+
+        .news-card a {
+            color: #665B49;
+            font-weight: bold;
+            text-decoration: none;
+        }
+
+        .news-card a:hover {
+            color: #B17C19;
+        }
+
+        .about {
+            background-color: #FFFDF7;
+            padding: 2rem;
+            margin-top: 2rem;
+            border-left: 5px solid #D69E36;
+            border-radius: 8px;
+        }
+
+        footer {
+            background-color: #292725;
+            color: white;
+            text-align: center;
+            padding: 1.5rem;
+            margin-top: 2rem;
+        }
+
+        /* Tablet Breakpoint */
+        @media (max-width: 900px) {
+            header h1 {
+                font-size: 5vw;
+            }
+
+            .news-card {
+                width: 45%;
+            }
+
+            nav {
+                gap: 1.2rem;
+            }
+        }
+
+        /* Mobile Breakpoint */
+        @media (max-width: 600px) {
+            header {
+                padding: 1.5rem;
+                min-height: 20vh;
+            }
+
+            header h1 {
+                font-size: 8vw;
+            }
+
+            header p {
+                font-size: 1rem;
+            }
+
+            nav {
+                flex-direction: column;
+                align-items: center;
+                gap: 1rem;
+            }
+
+            .container {
+                width: 94%;
+            }
+
+            .container h2 {
+                font-size: 1.5rem;
+            }
+
+            .news-container {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .news-card {
+                width: 100%;
+                min-width: 0;
+            }
+
+            .about {
+                padding: 1rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>DAILY NEWS PORTAL</h1>
+        <p>Your World, Your News, Your Update!</p>
+    </header>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#national">National</a>
+        <a href="#technology">Technology</a>
+        <a href="#sports">Sports</a>
+        <a href="#about">About</a>
+    </nav>
+
+    <div class="breaking">
+        BREAKING NEWS: Stay Updated With The Latest Headlines!
+    </div>
+
+    <div class="container" id="home">
+
+        <h2>Latest News</h2>
+
+        <div class="news-container">
+
+            <div class="news-card" id="national">
+                <p class="category">NATIONAL NEWS</p>
+                <h3>Education and Technology</h3>
+                <p>
+                    Digital education is creating new learning
+                    opportunities for students across the country.
+                    Modern technology is changing classrooms.
+                </p>
+                <a href="#about">Read More →</a>
+            </div>
+
+            <div class="news-card" id="technology">
+                <p class="category">TECHNOLOGY</p>
+                <h3>Artificial Intelligence</h3>
+                <p>
+                    Artificial intelligence is transforming
+                    industries through automation, smart tools
+                    and innovative digital solutions.
+                </p>
+                <a href="#about">Read More →</a>
+            </div>
+
+            <div class="news-card" id="sports">
+                <p class="category">SPORTS NEWS</p>
+                <h3>Sports and Fitness</h3>
+                <p>
+                    Sports encourage teamwork, discipline
+                    and healthy competition among young
+                    people around the world.
+                </p>
+                <a href="#about">Read More →</a>
+            </div>
+
+            <div class="news-card">
+                <p class="category">SCIENCE NEWS</p>
+                <h3>New Scientific Discoveries</h3>
+                <p>
+                    Scientific research continues to bring
+                    new ideas and discoveries that can
+                    improve everyday life.
+                </p>
+                <a href="#about">Read More →</a>
+            </div>
+
+            <div class="news-card">
+                <p class="category">BUSINESS NEWS</p>
+                <h3>Digital Business Growth</h3>
+                <p>
+                    Online businesses are growing with
+                    digital platforms and new opportunities
+                    for entrepreneurs.
+                </p>
+                <a href="#about">Read More →</a>
+            </div>
+
+            <div class="news-card">
+                <p class="category">WORLD NEWS</p>
+                <h3>Global Developments</h3>
+                <p>
+                    Countries continue working together
+                    on education, innovation and
+                    international development.
+                </p>
+                <a href="#about">Read More →</a>
+            </div>
+
+        </div>
+
+        <div class="about" id="about">
+            <h2>About Our News Portal</h2>
+            <p>
+                Daily News Portal provides information
+                about national news, technology, sports,
+                science and business. Our aim is to keep
+                readers informed about important topics.
+            </p>
+        </div>
+
+    </div>
+
+    <footer>
+        <h3>DAILY NEWS PORTAL</h3>
+        <p>Your World, Your News, Your Update!</p>
+        <p>&copy; 2026 Daily News Portal. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
