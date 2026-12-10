@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CampusConnect - Student Portal</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background-color: #f4f7fb;
+        color: #26364a;
+    }
+    .navbar {
+        background-color: #173b67;
+    }
+    .navbar-brand {
+        color: white;
+        font-size: 24px;
+        font-weight: bold;
+    }
+    .navbar-brand:hover {
+    color: #d7e8ff;
+}
+.nav-link {
+    color: white;
+    margin-left: 12px;
+}
+.nav-link:hover {
+    color: #a9d1ff;
+}
+.welcome {
+    background-color: #dceaff;
+    padding: 65px 20px;
+    text-align: center;
+}
+.welcome h1 {
+    color: #173b67;
+    font-size: 38px;
+    font-weight: bold;
+}
+.welcome p {
+    font-size: 17px;
+    margin-top: 15px;
+}
+.main-heading {
+    color: #173b67;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+.about-section {
+    padding: 45px 20px;
+    background-color: white;
+}
+.about-section img {
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+.notice-section {
+    padding: 45px 20px;
+    background-color: #eef3f9;
+}
+.notice {
+    background-color: white;
+    padding: 15px;
+    margin-bottom: 12px;
+    border-left: 5px solid #2d6ca2;
+}
+.notice h5 {
+    color: #173b67;
+    margin-bottom: 5px;
+}
+.timetable-section {
+    padding: 45px 20px;
+    background-color: white;
+}
+.table thead {
+    background-color: #173b67;
+    color: white;
+}
+.event-section {
+    padding: 45px 20px;
+    background-color: #dceaff;
+}
+.event-section ul {
+    line-height: 2.2;
+}
+.contact-section {
+    padding: 40px 20px;
+    background-color: #173b67;
+    color: white;
+}
+.contact-section h2 {
+    color: white;
+}
+.footer {
+    background-color: #102b4b;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+    .btn-custom {
+        background-color: #173b67;
+        color: white;
+        padding: 10px 22px;
+    }
+    .btn-custom:hover {
+        background-color: #285887;
+        color: white;
+    }
+  </style>
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg">
+    <div class="container">
+        <a class="navbar-brand" href="#">CampusConnect</a>
+        <button class="navbar-toggler bg-light" type="button"
+          data-bs-toggle="collapse" data-bs-target="#menu">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="menu">
+          <ul class="navbar-nav ms-auto">
+             <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+             <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+             <li class="nav-item"><a class="nav-link" href="#notices">Notices</a></li>
+             <li class="nav-item"><a class="nav-link" href="#timetable">Timetable</a></li>
+             <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+         </ul>
+    </div>
+  </div>
+</nav>
+<section class="welcome" id="home">
+  <div class="container">
+    <h1>Welcome to CampusConnect</h1>
+    <p>Your simple guide to college updates, classes and campus activities.</p>
+    <a href="#notices" class="btn btn-custom mt-3">View Latest Notices</a>
+  </div>
+</section>
+<section class="about-section" id="about">
+  <div class="container">
+    <div class="row align-items-center">
+         <div class="col-md-6">
+           <h2 class="main-heading">About Our Campus</h2>
+           <p>
+             CampusConnect is a student portal designed to keep students
+             updated about college activities and important information.
+           </p>
+           <p>
+             Students can check announcements, view their class timetable
+             and know about upcoming events in one place.
+           </p>
+         </div>
+         <div class="col-md-6">
+           <img src="https://images.unsplash.com/photo-1562774053-701939374585?w=900"
+             alt="College campus">
+       </div>
+    </div>
+  </div>
+</section>
+<section class="notice-section" id="notices">
+  <div class="container">
+    <h2 class="main-heading">Notice Board</h2>
+    <div class="notice">
+       <h5>Examination Notice</h5>
+       <p>Students are requested to check the examination schedule.</p>
+       <small>Posted: 2 December 2026</small>
+    </div>
+    <div class="notice">
+       <h5>Library Update</h5>
+       <p>The library will remain open until 5 PM on weekdays.</p>
+       <small>Posted: 1 December 2026</small>
+    </div>
+    <div class="notice">
+       <h5>Assignment Submission</h5>
+       <p>Submit your pending assignments to the subject teacher.</p>
+       <small>Posted: 30 November 2026</small>
+    </div>
+  </div>
+</section>
+<section class="timetable-section" id="timetable">
+  <div class="container">
+    <h2 class="main-heading">Class Timetable</h2>
+    <div class="table-responsive">
+       <table class="table table-bordered table-striped text-center">
+         <thead>
+            <tr>
+              <th>Day</th>
+              <th>9:00 - 10:00</th>
+              <th>10:00 - 11:00</th>
+              <th>11:00 - 12:00</th>
+            </tr>
+         </thead>
+         <tbody>
+            <tr>
+              <td>Monday</td>
+              <td>Mathematics</td>
+              <td>Computer Science</td>
+              <td>English</td>
+            </tr>
+            <tr>
+              <td>Tuesday</td>
+              <td>Programming</td>
+              <td>Mathematics</td>
+              <td>Physics</td>
+            </tr>
+             <tr>
+               <td>Wednesday</td>
+               <td>English</td>
+               <td>Physics</td>
+               <td>Computer Science</td>
+             </tr>
+             <tr>
+               <td>Thursday</td>
+               <td>Mathematics</td>
+               <td>Programming</td>
+               <td>English</td>
+             </tr>
+             <tr>
+               <td>Friday</td>
+               <td>Physics</td>
+               <td>Computer Science</td>
+               <td>Programming</td>
+             </tr>
+           </tbody>
+       </table>
+    </div>
+  </div>
+</section>
+<section class="event-section">
+  <div class="container">
+    <div class="row">
+       <div class="col-md-6">
+           <h2 class="main-heading">Upcoming Events</h2>
+           <ul>
+             <li>Web Design Workshop - 8 December</li>
+             <li>Annual College Fest - 12 December</li>
+             <li>Career Guidance Session - 15 December</li>
+           </ul>
+       </div>
+       <div class="col-md-6">
+           <h2 class="main-heading">Student Information</h2>
+           <p><b>Portal Name:</b> CampusConnect</p>
+           <p><b>For:</b> College Students</p>
+           <p><b>Purpose:</b> College updates and information</p>
+       </div>
+    </div>
+  </div>
+</section>
+<section class="contact-section" id="contact">
+  <div class="container">
+    <h2>Contact Us</h2>
+    <p>Have a question? Fill in the details below.</p>
+    <form>
+       <div class="mb-3">
+           <label class="form-label">Your Name</label>
+           <input type="text" class="form-control" placeholder="Enter your name">
+       </div>
+          <div class="mb-3">
+              <label class="form-label">Email Address</label>
+              <input type="email" class="form-control" placeholder="Enter your email">
+          </div>
+          <div class="mb-3">
+              <label class="form-label">Message</label>
+              <textarea class="form-control" rows="3" placeholder="Write your message"></textarea>
+          </div>
+          <button type="submit" class="btn btn-light">Submit</button>
+       </form>
+    </div>
+  </section>
+  <footer class="footer">
+    <p class="mb-0">© 2026 CampusConnect | Student Campus Portal</p>
+  </footer>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

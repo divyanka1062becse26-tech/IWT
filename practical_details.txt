@@ -1,0 +1,70 @@
+PRACTICAL 24: Mini Project: CampusConnect Student Portal
+
+Name: Divyanka Gupta
+Roll No.: 2610991062
+Course: B.E. CSE (Semester 1, Group G11)
+University: Chitkara University, Punjab
+Subject: Introduction to Web Technologies (26CSE0106)
+
+Aim:
+Develop and deploy a complete responsive website integrating HTML5, CSS3, Bootstrap, testing, optimization, and deployment techniques as a mini project.
+
+Objective:
+To develop and deploy a complete responsive website integrating HTML5, CSS3, Bootstrap, testing, optimisation and deployment.
+
+Description:
+CampusConnect, a responsive student portal, was developed using HTML5, CSS3 and Bootstrap, with sections for About, Notices, Timetable and Contact.
+
+Features Included:
+1. Responsive Bootstrap navbar and welcome section
+2. About section with optimised image
+3. Notices section
+4. Timetable table
+5. Contact form
+6. Tested and deployed on GitHub Pages
+
+Files in this folder:
+- index.html - source code
+- practical_details.txt - this file
+
+HTML Elements Used:
+- <!DOCTYPE html>
+- <html>
+- <head>
+- <title>
+- <meta>
+- <link>
+- <style>
+- <body>
+- <nav>
+- <section>
+- <footer>
+- <a>
+- <b>
+- <button>
+- <div>
+- <form>
+- <h1>
+- <h2>
+- <h5>
+- <img>
+- <input>
+- <label>
+- <li>
+- <p>
+- <small>
+- <span>
+- <table>
+- <tbody>
+- <td>
+- <textarea>
+- <th>
+- <thead>
+- <tr>
+- <ul>
+
+Output:
+The webpage displays correctly in the browser with the required content and formatting. Output screenshot is included in the practical file PDF.
+
+Conclusion:
+The mini project combined HTML5, CSS3, Bootstrap, testing and deployment into a complete website.
