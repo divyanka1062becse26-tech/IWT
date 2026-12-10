@@ -1,0 +1,64 @@
+PRACTICAL 3: Department Webpage using Semantic HTML5
+
+Name: Divyanka Gupta
+Roll No.: 2610991062
+Course: B.E. CSE (Semester 1, Group G11)
+University: Chitkara University, Punjab
+Subject: Introduction to Web Technologies (26CSE0106)
+
+Aim:
+Build a department webpage using semantic HTML5 elements such as <header>, <nav>, <section>, <article>, <aside> and <footer>.
+
+Objective:
+To build a department webpage using semantic HTML5 elements such as header, nav, section, article, aside and footer.
+
+Description:
+A Computer Science department page was built with a coloured header and navigation bar, sections for About, Programs, Faculty and Contact, an article, an aside and a footer. A table lists programs with duration and eligibility, and an image is placed in the faculty section.
+
+Features Included:
+1. Header with department title
+2. Navigation links to page sections using anchors
+3. Programs table (program, duration, eligibility)
+4. Article and aside elements
+5. Image with width, height and alignment
+6. Footer with copyright
+
+Files in this folder:
+- index.html - source code
+- practical_details.txt - this file
+
+HTML Elements Used:
+- <!DOCTYPE html>
+- <html>
+- <head>
+- <title>
+- <meta>
+- <body>
+- <header>
+- <main>
+- <section>
+- <article>
+- <aside>
+- <footer>
+- <a>
+- <br>
+- <div>
+- <font>
+- <h1>
+- <h2>
+- <h3>
+- <hr>
+- <img>
+- <li>
+- <p>
+- <table>
+- <td>
+- <th>
+- <tr>
+- <ul>
+
+Output:
+The webpage displays correctly in the browser with the required content and formatting. Output screenshot is included in the practical file PDF.
+
+Conclusion:
+The practical helped in understanding how semantic elements give meaning and structure to a webpage.
