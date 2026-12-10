@@ -1,0 +1,64 @@
+PRACTICAL 8: Online Course Webpage (Meta Tags, Title, Semantic Elements)
+
+Name: Divyanka Gupta
+Roll No.: 2610991062
+Course: B.E. CSE (Semester 1, Group G11)
+University: Chitkara University, Punjab
+Subject: Introduction to Web Technologies (26CSE0106)
+
+Aim:
+Prepare an online college course webpage using suitable meta tags, favicon, page title, semantic elements, headings, and basic SEO practices.
+
+Objective:
+To prepare an online college course webpage using meta tags, page title, semantic elements, headings and basic SEO practices.
+
+Description:
+A Web Development course page was created with course overview, important dates table, topics list and guidelines. It uses meta charset, viewport meta tag, lang attribute and a descriptive title.
+
+Features Included:
+1. meta charset and viewport tags
+2. Descriptive page title and lang attribute
+3. Semantic header, nav, main, section, aside and footer
+4. Heading hierarchy (h1 to h3)
+5. Course dates table
+6. Module list and guidelines blockquote
+
+Files in this folder:
+- index.html - source code
+- practical_details.txt - this file
+
+HTML Elements Used:
+- <!DOCTYPE html>
+- <html>
+- <head>
+- <title>
+- <meta>
+- <body>
+- <header>
+- <nav>
+- <main>
+- <section>
+- <aside>
+- <footer>
+- <a>
+- <b>
+- <blockquote>
+- <center>
+- <font>
+- <h2>
+- <h3>
+- <hr>
+- <li>
+- <p>
+- <small>
+- <table>
+- <td>
+- <th>
+- <tr>
+- <ul>
+
+Output:
+The webpage displays correctly in the browser with the required content and formatting. Output screenshot is included in the practical file PDF.
+
+Conclusion:
+The practical helped in applying basic SEO practices and semantic structure to a webpage.

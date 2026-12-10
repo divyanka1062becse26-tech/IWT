@@ -1,0 +1,50 @@
+PRACTICAL 13: Product / Service Card Layout (Box Model)
+
+Name: Divyanka Gupta
+Roll No.: 2610991062
+Course: B.E. CSE (Semester 1, Group G11)
+University: Chitkara University, Punjab
+Subject: Introduction to Web Technologies (26CSE0106)
+
+Aim:
+Design a product/service card layout using margins, padding, borders, backgrounds, width, height, and the CSS box-sizing property.
+
+Objective:
+To design a product/service card layout using margins, padding, borders, backgrounds, width, height and box-sizing.
+
+Description:
+A store page with product and service cards was created. Each card uses the box model properties and box-sizing: border-box.
+
+Features Included:
+1. Cards with fixed width and height
+2. Margin, padding and border-radius
+3. Borders and background colours
+4. box-sizing: border-box on all elements
+5. Price styling and styled buttons with hover effect
+6. Header and footer styling
+
+Files in this folder:
+- index.html - source code
+- practical_details.txt - this file
+
+HTML Elements Used:
+- <!DOCTYPE html>
+- <html>
+- <head>
+- <title>
+- <style>
+- <body>
+- <header>
+- <footer>
+- <button>
+- <div>
+- <h1>
+- <h2>
+- <h3>
+- <p>
+
+Output:
+The webpage displays correctly in the browser with the required content and formatting. Output screenshot is included in the practical file PDF.
+
+Conclusion:
+The practical helped in understanding the CSS box model and its effect on layout.

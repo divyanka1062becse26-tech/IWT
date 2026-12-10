@@ -1,0 +1,31 @@
+PRACTICAL 22: Deploying a Static Website on GitHub Pages
+
+Name: Divyanka Gupta
+Roll No.: 2610991062
+Course: B.E. CSE (Semester 1, Group G11)
+University: Chitkara University, Punjab
+Subject: Introduction to Web Technologies (26CSE0106)
+
+Aim:
+Deploy a tested and optimized static website on GitHub Pages. Create and configure the repository, upload the required website files.
+
+Objective:
+To deploy a tested and optimised static website on GitHub Pages.
+
+Description:
+A repository was created on GitHub, the website files of Experiment 21 were uploaded, and GitHub Pages was enabled to host the site. The deployed site was tested in mobile view.
+
+Features Included:
+1. Creating a GitHub repository
+2. Uploading website files
+3. Enabling GitHub Pages in repository settings
+4. Opening the live URL and testing in mobile view
+
+Files in this folder:
+- practical_details.txt - this file
+
+Output:
+The website was successfully hosted on GitHub Pages and worked correctly in mobile view.
+
+Conclusion:
+The practical helped in publishing a static website online using GitHub Pages.

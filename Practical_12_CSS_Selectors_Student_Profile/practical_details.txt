@@ -1,0 +1,59 @@
+PRACTICAL 12: Student Profile with CSS Selectors, Specificity and Inheritance
+
+Name: Divyanka Gupta
+Roll No.: 2610991062
+Course: B.E. CSE (Semester 1, Group G11)
+University: Chitkara University, Punjab
+Subject: Introduction to Web Technologies (26CSE0106)
+
+Aim:
+Create a webpage and style it using inline, internal, and external CSS, demonstrating selectors, colors, units, typography, and basic text styling.
+
+Objective:
+To create a student profile webpage demonstrating element, class, ID, attribute and combined selectors along with specificity and inheritance.
+
+Description:
+A styled student profile page was created with personal information, skills, education table, hobbies and career goal.
+
+Features Included:
+1. Element, class and ID selectors
+2. Attribute selector a[href^="mailto:"]
+3. Combined (.skills li) and grouped (.info, .skills) selectors
+4. Specificity example (inline style vs. ID vs. class)
+5. Inheritance of colour and font
+6. Styled table with tr:nth-child(even)
+
+Files in this folder:
+- index.html - source code
+- practical_details.txt - this file
+
+HTML Elements Used:
+- <!DOCTYPE html>
+- <html>
+- <head>
+- <title>
+- <style>
+- <body>
+- <header>
+- <footer>
+- <a>
+- <b>
+- <center>
+- <div>
+- <h1>
+- <h2>
+- <h3>
+- <hr>
+- <li>
+- <p>
+- <table>
+- <td>
+- <th>
+- <tr>
+- <ul>
+
+Output:
+The webpage displays correctly in the browser with the required content and formatting. Output screenshot is included in the practical file PDF.
+
+Conclusion:
+The practical helped in understanding how CSS selects elements and how conflicts are resolved by specificity.

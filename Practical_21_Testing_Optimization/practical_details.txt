@@ -1,0 +1,59 @@
+PRACTICAL 21: Cross-browser and Responsive Testing, Performance Optimisation
+
+Name: Divyanka Gupta
+Roll No.: 2610991062
+Course: B.E. CSE (Semester 1, Group G11)
+University: Chitkara University, Punjab
+Subject: Introduction to Web Technologies (26CSE0106)
+
+Aim:
+A responsive college event webpage contains multiple images, CSS files, and media resources. Test the webpage on different browsers and screen sizes, identify compatibility issues, and optimize its images, CSS, and media resources to improve loading performance.
+
+Objective:
+To test a responsive college event webpage on different browsers and screen sizes, identify compatibility issues and optimise resources.
+
+Description:
+A Bootstrap-based college event page with event images was tested for responsiveness. Images use reduced sizes (w=600&q=75) and fixed heights with object-fit to improve loading speed.
+
+Features Included:
+1. Bootstrap responsive grid and navbar
+2. Optimised images (smaller width, lower quality)
+3. Consistent image sizing using object-fit
+4. Testing on different screen sizes and browsers
+5. Event cards with contact section
+
+Files in this folder:
+- index.html - source code
+- practical_details.txt - this file
+
+HTML Elements Used:
+- <!DOCTYPE html>
+- <html>
+- <head>
+- <title>
+- <meta>
+- <link>
+- <style>
+- <body>
+- <nav>
+- <section>
+- <footer>
+- <a>
+- <button>
+- <div>
+- <h1>
+- <h2>
+- <h4>
+- <h5>
+- <img>
+- <li>
+- <p>
+- <span>
+- <strong>
+- <ul>
+
+Output:
+The webpage displays correctly in the browser with the required content and formatting. Output screenshot is included in the practical file PDF.
+
+Conclusion:
+The practical helped in testing a page across browsers and improving its loading performance.

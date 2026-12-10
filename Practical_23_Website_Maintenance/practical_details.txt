@@ -1,0 +1,62 @@
+PRACTICAL 23: Website Maintenance
+
+Name: Divyanka Gupta
+Roll No.: 2610991062
+Course: B.E. CSE (Semester 1, Group G11)
+University: Chitkara University, Punjab
+Subject: Introduction to Web Technologies (26CSE0106)
+
+Aim:
+Perform maintenance of the deployed website by updating webpage content, checking and correcting broken links, validating HTML and CSS, and verifying accessibility and responsive behavior across different screen sizes.
+
+Objective:
+To maintain a deployed website by updating content, correcting broken links, validating HTML and CSS and checking accessibility and responsiveness.
+
+Description:
+A website maintenance page was created with latest updates, a maintenance checklist table, test links for navigation and a contact section.
+
+Features Included:
+1. Latest updates section
+2. Maintenance checklist table with status
+3. Test links for in-page navigation
+4. Responsive Bootstrap table (table-responsive)
+5. Contact section and footer
+
+Files in this folder:
+- index.html - source code
+- practical_details.txt - this file
+
+HTML Elements Used:
+- <!DOCTYPE html>
+- <html>
+- <head>
+- <title>
+- <meta>
+- <link>
+- <style>
+- <body>
+- <nav>
+- <section>
+- <footer>
+- <a>
+- <button>
+- <div>
+- <h1>
+- <h2>
+- <h5>
+- <li>
+- <p>
+- <span>
+- <table>
+- <tbody>
+- <td>
+- <th>
+- <thead>
+- <tr>
+- <ul>
+
+Output:
+The webpage displays correctly in the browser with the required content and formatting. Output screenshot is included in the practical file PDF.
+
+Conclusion:
+The practical helped in understanding the tasks involved in keeping a website updated and error-free.

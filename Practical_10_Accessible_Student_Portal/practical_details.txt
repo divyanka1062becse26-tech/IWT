@@ -1,0 +1,64 @@
+PRACTICAL 10: Accessible Student Campus Portal
+
+Name: Divyanka Gupta
+Roll No.: 2610991062
+Course: B.E. CSE (Semester 1, Group G11)
+University: Chitkara University, Punjab
+Subject: Introduction to Web Technologies (26CSE0106)
+
+Aim:
+Improve the college/student webpage by implementing semantic HTML elements, meaningful labels, alternative text for images, accessible form controls, keyboard friendly navigation, and appropriate accessibility features to make the webpage usable by a wider range of users.
+
+Objective:
+To improve the student webpage using semantic HTML, meaningful labels, accessible form controls, keyboard-friendly navigation and accessibility features.
+
+Description:
+The student portal was improved with clear headings, label elements linked to form controls, placeholders, a structured marks table and in-page navigation that works with the keyboard.
+
+Features Included:
+1. label elements for every form control
+2. Placeholders and meaningful field names
+3. Table with header cells (th)
+4. Anchor-based keyboard-friendly navigation
+5. Ordered list of college rules
+6. Notice section and contact information
+
+Files in this folder:
+- index.html - source code
+- practical_details.txt - this file
+
+HTML Elements Used:
+- <!DOCTYPE html>
+- <html>
+- <head>
+- <title>
+- <body>
+- <a>
+- <b>
+- <br>
+- <center>
+- <font>
+- <form>
+- <h1>
+- <h2>
+- <h3>
+- <hr>
+- <input>
+- <label>
+- <li>
+- <ol>
+- <option>
+- <p>
+- <select>
+- <table>
+- <td>
+- <textarea>
+- <th>
+- <tr>
+- <ul>
+
+Output:
+The webpage displays correctly in the browser with the required content and formatting. Output screenshot is included in the practical file PDF.
+
+Conclusion:
+The practical helped in making a webpage more usable for a wider range of users.

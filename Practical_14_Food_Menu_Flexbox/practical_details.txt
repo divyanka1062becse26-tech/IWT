@@ -1,0 +1,53 @@
+PRACTICAL 14: Responsive Food Menu using CSS Flexbox
+
+Name: Divyanka Gupta
+Roll No.: 2610991062
+Course: B.E. CSE (Semester 1, Group G11)
+University: Chitkara University, Punjab
+Subject: Introduction to Web Technologies (26CSE0106)
+
+Aim:
+Develop a responsive food menu or product catalogue using CSS Flexbox for alignment, spacing, direction, wrapping, and sizing.
+
+Objective:
+To develop a responsive food menu using CSS Flexbox for alignment, spacing, direction, wrapping and sizing.
+
+Description:
+The Sage & Spoon food menu uses a Flexbox container to arrange food cards, with a media query for small screens.
+
+Features Included:
+1. display: flex with flex-direction and flex-wrap
+2. justify-content, align-items and gap
+3. flex: 1 1 250px for flexible card sizing
+4. Media query at 600px for mobile layout
+5. Styled navigation bar, buttons and footer
+
+Files in this folder:
+- index.html - source code
+- practical_details.txt - this file
+
+HTML Elements Used:
+- <!DOCTYPE html>
+- <html>
+- <head>
+- <title>
+- <style>
+- <body>
+- <header>
+- <nav>
+- <section>
+- <footer>
+- <a>
+- <button>
+- <center>
+- <div>
+- <h1>
+- <h2>
+- <h3>
+- <p>
+
+Output:
+The webpage displays correctly in the browser with the required content and formatting. Output screenshot is included in the practical file PDF.
+
+Conclusion:
+The practical helped in building flexible, responsive layouts using Flexbox.

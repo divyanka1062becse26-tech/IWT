@@ -1,0 +1,53 @@
+PRACTICAL 20: Debugging HTML and CSS using Browser Developer Tools
+
+Name: Divyanka Gupta
+Roll No.: 2610991062
+Course: B.E. CSE (Semester 1, Group G11)
+University: Chitkara University, Punjab
+Subject: Introduction to Web Technologies (26CSE0106)
+
+Aim:
+A college website has been developed using HTML5 and CSS3, but some elements are incorrectly aligned, links are not working, and the webpage contains HTML and CSS errors. Identify and correct the errors using Browser Developer Tools and validate the corrected HTML and CSS code.
+
+Objective:
+To identify and correct HTML and CSS errors using Browser Developer Tools and validate the corrected code.
+
+Description:
+A college page (index.html with style2.css) was debugged using the Console, Elements, Styles, Computed and Network tabs. The corrected code uses valid tags, a correct stylesheet link, matching anchor IDs and Flexbox navigation.
+
+Features Included:
+1. Steps to inspect pages using Developer Tools
+2. Common errors and corrections table (tags, closing tags, CSS syntax, alignment, broken links, missing CSS)
+3. Navigation links matched with section IDs
+4. Flexbox navigation with media query for mobile
+5. Corrected external stylesheet style2.css
+
+Files in this folder:
+- index.html - source code
+- style2.css - external stylesheet
+- practical_details.txt - this file
+
+HTML Elements Used:
+- <!DOCTYPE html>
+- <html>
+- <head>
+- <title>
+- <meta>
+- <link>
+- <body>
+- <header>
+- <nav>
+- <section>
+- <footer>
+- <a>
+- <h1>
+- <h2>
+- <li>
+- <p>
+- <ul>
+
+Output:
+The webpage displays correctly in the browser with the required content and formatting. Output screenshot is included in the practical file PDF.
+
+Conclusion:
+The practical helped in finding and fixing HTML and CSS errors using Developer Tools.

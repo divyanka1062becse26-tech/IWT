@@ -1,0 +1,62 @@
+PRACTICAL 11: Inline, Internal and External CSS
+
+Name: Divyanka Gupta
+Roll No.: 2610991062
+Course: B.E. CSE (Semester 1, Group G11)
+University: Chitkara University, Punjab
+Subject: Introduction to Web Technologies (26CSE0106)
+
+Aim:
+Create a webpage and style it using inline, internal, and external CSS, demonstrating selectors, colors, units, typography, and basic text styling.
+
+Objective:
+To style a webpage using inline, internal and external CSS demonstrating selectors, colours, units, typography and text styling.
+
+Description:
+The Creative Learning Hub page uses all three CSS methods: inline styles on elements, an internal <style> block, and an external stylesheet (style.css).
+
+Features Included:
+1. Inline CSS on the main heading
+2. Internal CSS for h2, p, .section, #home and a
+3. External stylesheet style.css linked with <link>
+4. Element, class and ID selectors
+5. Colours, font-family, font-size, line-height, letter-spacing
+6. Table styling with nth-child
+
+Files in this folder:
+- index.html - source code
+- style.css - external stylesheet
+- practical_details.txt - this file
+
+HTML Elements Used:
+- <!DOCTYPE html>
+- <html>
+- <head>
+- <title>
+- <link>
+- <style>
+- <body>
+- <header>
+- <nav>
+- <footer>
+- <a>
+- <b>
+- <blockquote>
+- <div>
+- <h1>
+- <h2>
+- <h3>
+- <hr>
+- <li>
+- <p>
+- <table>
+- <td>
+- <th>
+- <tr>
+- <ul>
+
+Output:
+The webpage displays correctly in the browser with the required content and formatting. Output screenshot is included in the practical file PDF.
+
+Conclusion:
+The practical helped in understanding the three ways of applying CSS and how they combine.

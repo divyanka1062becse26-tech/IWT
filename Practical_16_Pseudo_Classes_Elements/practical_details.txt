@@ -1,0 +1,52 @@
+PRACTICAL 16: Pseudo-classes and Pseudo-elements
+
+Name: Divyanka Gupta
+Roll No.: 2610991062
+Course: B.E. CSE (Semester 1, Group G11)
+University: Chitkara University, Punjab
+Subject: Introduction to Web Technologies (26CSE0106)
+
+Aim:
+Develop any webpage with pseudo-classes and pseudo-elements. Use pseudo-elements ::before and ::after to insert decorative or functional content without modifying HTML.
+
+Objective:
+To develop a webpage using pseudo-classes and pseudo-elements, including ::before and ::after.
+
+Description:
+The Book Haven page uses :hover, :active and :focus pseudo-classes and ::before / ::after to add decorative content without changing the HTML.
+
+Features Included:
+1. ::before adds a star before book titles
+2. ::after adds a line under headings and text after the footer
+3. a:hover, button:hover, button:active
+4. input:focus styling
+5. Book card hover effect with transform
+
+Files in this folder:
+- index.html - source code
+- practical_details.txt - this file
+
+HTML Elements Used:
+- <!DOCTYPE html>
+- <html>
+- <head>
+- <title>
+- <style>
+- <body>
+- <header>
+- <nav>
+- <footer>
+- <a>
+- <button>
+- <div>
+- <h1>
+- <h2>
+- <h3>
+- <input>
+- <p>
+
+Output:
+The webpage displays correctly in the browser with the required content and formatting. Output screenshot is included in the practical file PDF.
+
+Conclusion:
+The practical helped in adding interactivity and decoration using pseudo-classes and pseudo-elements.

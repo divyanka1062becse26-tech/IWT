@@ -1,0 +1,56 @@
+PRACTICAL 18: Bootstrap Grid System and Utility Classes
+
+Name: Divyanka Gupta
+Roll No.: 2610991062
+Course: B.E. CSE (Semester 1, Group G11)
+University: Chitkara University, Punjab
+Subject: Introduction to Web Technologies (26CSE0106)
+
+Aim:
+Develop a Web Page Layout using Bootstrap Grid System and Utility Classes
+
+Objective:
+To develop a webpage layout using the Bootstrap grid system and utility classes.
+
+Description:
+A College Information page was created using Bootstrap 5 with a responsive navbar, hero section, course cards and facility boxes.
+
+Features Included:
+1. Bootstrap 5.3.3 loaded from CDN
+2. Responsive navbar with toggler
+3. Grid: row, col-md-4, col-6 col-md-3
+4. Utility classes: mt-2, mb-0, text-center, g-4, shadow-sm, rounded
+5. Custom colour theme using internal CSS
+
+Files in this folder:
+- index.html - source code
+- practical_details.txt - this file
+
+HTML Elements Used:
+- <!DOCTYPE html>
+- <html>
+- <head>
+- <title>
+- <meta>
+- <link>
+- <style>
+- <body>
+- <nav>
+- <section>
+- <footer>
+- <a>
+- <button>
+- <div>
+- <h1>
+- <h2>
+- <h5>
+- <li>
+- <p>
+- <span>
+- <ul>
+
+Output:
+The webpage displays correctly in the browser with the required content and formatting. Output screenshot is included in the practical file PDF.
+
+Conclusion:
+The practical helped in building responsive layouts quickly using Bootstrap.
