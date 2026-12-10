@@ -1,0 +1,68 @@
+PRACTICAL 5: College Event Webpage with Images, Audio and Video
+
+Name: Divyanka Gupta
+Roll No.: 2610991062
+Course: B.E. CSE (Semester 1, Group G11)
+University: Chitkara University, Punjab
+Subject: Introduction to Web Technologies (26CSE0106)
+
+Aim:
+Create a college event webpage incorporating images, audio, and video using appropriate HTML5 elements and attributes.
+
+Objective:
+To create a college event webpage incorporating images, audio and video using HTML5 elements and attributes.
+
+Description:
+A tech fest page (APOGEE 2026) was created with event details, activities, a schedule table, an image gallery, an audio player, a video player, instructions and contact information.
+
+Features Included:
+1. Event details table and schedule table
+2. Image gallery with alt text, width and height
+3. <audio> element with controls and source
+4. <video> element with controls, width and height
+5. Navigation to all sections
+6. Aside with important instructions
+
+Files in this folder:
+- index.html - source code
+- practical_details.txt - this file
+
+HTML Elements Used:
+- <!DOCTYPE html>
+- <html>
+- <head>
+- <title>
+- <meta>
+- <body>
+- <header>
+- <nav>
+- <main>
+- <section>
+- <article>
+- <aside>
+- <footer>
+- <a>
+- <audio>
+- <b>
+- <div>
+- <h1>
+- <h2>
+- <h3>
+- <hr>
+- <img>
+- <li>
+- <p>
+- <small>
+- <source>
+- <table>
+- <td>
+- <th>
+- <tr>
+- <ul>
+- <video>
+
+Output:
+The webpage displays correctly in the browser with the required content and formatting. Output screenshot is included in the practical file PDF.
+
+Conclusion:
+The practical helped in embedding multimedia content in a webpage using HTML5 elements.
